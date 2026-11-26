@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none" role="img" aria-label="macOS Window Mockup Placeholder">
+  <defs>
+    <linearGradient id="winBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <!-- Window Shadow & Frame -->
+  <rect x="10" y="10" width="1180" height="730" rx="16" fill="url(#winBg)" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+  <!-- Window Titlebar -->
+  <rect x="10" y="10" width="1180" height="48" rx="16" fill="rgba(255,255,255,0.04)"/>
+  <!-- Window Controls (Traffic Lights) -->
+  <circle cx="36" cy="34" r="6.5" fill="#EF4444"/>
+  <circle cx="58" cy="34" r="6.5" fill="#F59E0B"/>
+  <circle cx="80" cy="34" r="6.5" fill="#10B981"/>
+  <!-- Title -->
+  <text x="600" y="38" font-family="-apple-system, sans-serif" font-size="14" font-weight="500" fill="#94A3B8" text-anchor="middle">DiskCollage — macOS</text>
+  <!-- Placeholder Inner Content Grid -->
+  <rect x="40" y="80" width="260" height="620" rx="10" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.06)"/>
+  <rect x="330" y="80" width="830" height="620" rx="10" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.06)"/>
+  <!-- Elegant Banner inside window -->
+  <circle cx="745" cy="340" r="44" fill="rgba(99,102,241,0.15)"/>
+  <path d="M730 340L742 352L765 328" stroke="#818CF8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="745" y="420" font-family="-apple-system, sans-serif" font-size="20" font-weight="600" fill="#F1F5F9" text-anchor="middle">Finální snímky obrazovky v plném rozlišení Retina</text>
+  <text x="745" y="450" font-family="-apple-system, sans-serif" font-size="14" fill="#94A3B8" text-anchor="middle">Budou pořízeny během praktického GUI testování na odemčeném Macu (Etapa 16BZ)</text>
+</svg>

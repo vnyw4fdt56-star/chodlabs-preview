@@ -1,0 +1,134 @@
+{
+  "$schema": "./schema.json",
+  "version": "1.0.0",
+  "lastUpdated": "2026-11-26",
+  "apps": [
+    {
+      "id": "diskcollage",
+      "name": "DiskCollage",
+      "tagline": {
+        "cs": "Čištění disku bezpečně a hravě",
+        "en": "Safe & smart disk space cleaner",
+        "de": "Festplatte sicher bereinigen"
+      },
+      "icon": "/assets/img/apps/diskcollage.png",
+      "platform": "macOS 13.0+",
+      "architecture": "Universal 2 (Apple Silicon & Intel)",
+      "status": "coming_soon",
+      "statusLabel": {
+        "cs": "Připravujeme",
+        "en": "Coming Soon",
+        "de": "In Vorbereitung"
+      },
+      "shortDescription": {
+        "cs": "Moderní a bezpečný nástroj pro analýzu úložiště, vyhledávání velkých souborů, duplicit a podobných fotografií na macOS.",
+        "en": "Modern and safe tool for storage analysis, large file discovery, duplicates, and similar photos on macOS.",
+        "de": "Modernes und sicheres Tool zur Speicheranalyse, Auffinden großer Dateien, Duplikate und ähnlicher Fotos auf macOS."
+      },
+      "pricingModel": "Freemium (Lite zdarma / Pro jednorázový nákup)",
+      "urls": {
+        "product": "/diskcollage/",
+        "support": "/diskcollage/support/",
+        "privacy": "/diskcollage/privacy/",
+        "appStore": null
+      },
+      "proFeatures": [
+        {
+          "id": "smart_duplicates",
+          "title": {
+            "cs": "Chytrý výběr duplicit",
+            "en": "Smart Duplicate Selection",
+            "de": "Intelligente Duplikatauswahl"
+          },
+          "description": {
+            "cs": "Inteligentní předvýběr kopií k bezpečnému přesunu do Koše jedním kliknutím.",
+            "en": "Intelligent pre-selection of redundant copies for one-click trash move.",
+            "de": "Intelligente Vorauswahl redundanter Kopien zum Verschieben in den Papierkorb mit einem Klick."
+          }
+        },
+        {
+          "id": "photo_comparison",
+          "title": {
+            "cs": "Porovnávání fotografií",
+            "en": "Side-by-Side Photo Comparison",
+            "de": "Direkter Fotovergleich"
+          },
+          "description": {
+            "cs": "Detailní vizuální porovnání podobných záběrů vedle sebe s lupou a metadaty.",
+            "en": "Detailed side-by-side visual inspection of similar shots with zoom and metadata.",
+            "de": "Detaillierter visueller Vergleich ähnlicher Aufnahmen nebeneinander mit Lupe und Metadaten."
+          }
+        },
+        {
+          "id": "deep_uninstaller",
+          "title": {
+            "cs": "Hloubkový odinstalátor",
+            "en": "Deep App Uninstaller",
+            "de": "Gründlicher App-Deinstallierer"
+          },
+          "description": {
+            "cs": "Dohledání a bezpečný úklid zapomenutých konfiguračních souborů a vyrovnávacích pamětí.",
+            "en": "Find and safely clean orphaned caches, application support data, and leftovers.",
+            "de": "Finden und sicheres Bereinigen verwaister Caches und Anwendungsreste."
+          }
+        },
+        {
+          "id": "advanced_filters",
+          "title": {
+            "cs": "Pokročilé filtry",
+            "en": "Advanced Filters & Sorting",
+            "de": "Erweiterte Filter & Sortierung"
+          },
+          "description": {
+            "cs": "Filtrování podle typu obsahu, věku, velikosti a skrytých systémových atributů.",
+            "en": "Filter by precise file kind, age, size thresholds, and hidden attributes.",
+            "de": "Filtern nach Dateityp, Alter, Schwellenwerten und Attributen."
+          }
+        },
+        {
+          "id": "analytical_export",
+          "title": {
+            "cs": "Export CSV a TXT",
+            "en": "Analytical CSV & TXT Export",
+            "de": "Analytischer CSV- & TXT-Export"
+          },
+          "description": {
+            "cs": "Kompletní asynchronní export detailního inventáře disku pro archivaci a audit.",
+            "en": "Full asynchronous export of disk inventory for audits, archiving, and analysis.",
+            "de": "Vollständiger asynchroner Export des Dateiinventars für Archivierung und Audits."
+          }
+        }
+      ]
+    },
+    {
+      "id": "screenmind",
+      "name": "ScreenMind",
+      "tagline": {
+        "cs": "Inteligentní kontextový asistent pro macOS",
+        "en": "Intelligent contextual assistant for macOS",
+        "de": "Intelligenter kontextueller Assistent für macOS"
+      },
+      "icon": "/assets/img/apps/screenmind-placeholder.svg",
+      "platform": "macOS",
+      "architecture": "Universal 2 (Apple Silicon & Intel)",
+      "status": "in_development",
+      "statusLabel": {
+        "cs": "Ve vývoji",
+        "en": "In Development",
+        "de": "In Entwicklung"
+      },
+      "shortDescription": {
+        "cs": "Připravovaná nová aplikace pro Mac. Více informací a ověřené parametry představíme po dokončení interních fází vývoje.",
+        "en": "Upcoming new macOS application. More information and verified specifications will be revealed following internal development milestones.",
+        "de": "Kommende neue macOS-Anwendung. Weitere Informationen und verifizierte Parameter werden nach Abschluss interner Entwicklungsphasen vorgestellt."
+      },
+      "pricingModel": "Bude upřesněno",
+      "urls": {
+        "product": "/screenmind/",
+        "support": "/screenmind/support/",
+        "privacy": "/screenmind/privacy/",
+        "appStore": null
+      }
+    }
+  ]
+}

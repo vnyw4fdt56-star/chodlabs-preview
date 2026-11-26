@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": { "cs": "Domů", "en": "Home", "de": "Startseite" },
+    "apps": { "cs": "Aplikace", "en": "Apps", "de": "Apps" },
+    "support": { "cs": "Podpora", "en": "Support", "de": "Support" },
+    "about": { "cs": "O nás", "en": "About", "de": "Über uns" },
+    "contact": { "cs": "Kontakt", "en": "Contact", "de": "Kontakt" }
+  },
+  "footer": {
+    "tagline": {
+      "cs": "Chytré, spolehlivé a bezpečné aplikace navržené pro ekosystém Apple. 100% soukromí bez sledování.",
+      "en": "Smart, reliable, and secure applications designed for the Apple ecosystem. 100% on-device privacy.",
+      "de": "Intelligente, zuverlässige und sichere Anwendungen für das Apple-Ökosystem. 100% Datenschutz auf dem Gerät."
+    },
+    "zeroTracking": {
+      "cs": "Bez sledování a telemetrie",
+      "en": "Zero tracking or telemetry",
+      "de": "Kein Tracking oder Telemetrie"
+    },
+    "allApps": { "cs": "Všechny aplikace", "en": "All Apps", "de": "Alle Apps" },
+    "supportHub": { "cs": "Centrum podpory", "en": "Support Hub", "de": "Hilfebereich" },
+    "contactUs": { "cs": "Kontaktovat nás", "en": "Contact Us", "de": "Kontaktieren" },
+    "aboutChodlabs": { "cs": "O ChodLabs", "en": "About ChodLabs", "de": "Über ChodLabs" },
+    "privacyPolicy": { "cs": "Zásady soukromí", "en": "Privacy Policy", "de": "Datenschutz" },
+    "copyright": { "cs": "Všechna práva vyhrazena.", "en": "All rights reserved.", "de": "Alle Rechte vorbehalten." },
+    "hostingNotice": {
+      "cs": "Statický web hostovaný na GitHub Pages bez externích závislostí.",
+      "en": "Static website hosted on GitHub Pages with zero external dependencies.",
+      "de": "Statische Website auf GitHub Pages gehostet ohne externe Abhängigkeiten."
+    }
+  },
+  "home": {
+    "metaTitle": {
+      "cs": "ChodLabs — Chytré aplikace pro každodenní život",
+      "en": "ChodLabs — Smart apps for everyday life",
+      "de": "ChodLabs — Intelligente Apps für den Alltag"
+    },
+    "metaDesc": {
+      "cs": "ChodLabs vyvíjí moderní, bezpečné a rychlé aplikace pro macOS bez sledování a reklam.",
+      "en": "ChodLabs crafts modern, secure, and fast applications for macOS with zero tracking.",
+      "de": "ChodLabs entwickelt moderne, sichere und schnelle Apps für macOS ohne Tracking."
+    },
+    "heroPill": {
+      "cs": "Ekosystém aplikací ChodLabs",
+      "en": "ChodLabs Application Ecosystem",
+      "de": "ChodLabs Anwendungs-Ökosystem"
+    },
+    "heroTitle1": { "cs": "Chytré aplikace pro", "en": "Smart apps for", "de": "Intelligente Apps für den" },
+    "heroTitleGrad": { "cs": "každodenní život", "en": "everyday life", "de": "Alltag" },
+    "heroSubtitle": {
+      "cs": "Tvoříme čistý, rychlý a promyšlený software pro macOS. Respektujeme vaše soukromí, šetříme čas a dbáme na maximální spolehlivost.",
+      "en": "We build clean, fast, and thoughtful software for macOS. We respect your privacy, save your time, and focus on absolute reliability.",
+      "de": "Wir entwickeln saubere, schnelle und durchdachte Software für macOS. Wir respektieren Ihre Privatsphäre und setzen auf höchste Zuverlässigkeit."
+    },
+    "btnExplore": { "cs": "Prozkoumat aplikace", "en": "Explore Apps", "de": "Apps entdecken" },
+    "btnMeetDiskCollage": { "cs": "Představení DiskCollage", "en": "Meet DiskCollage", "de": "DiskCollage ansehen" },
+    "value1Title": { "cs": "100% Soukromí", "en": "100% Privacy", "de": "100% Datenschutz" },
+    "value1Desc": {
+      "cs": "Vaše data nikdy neopouštějí zařízení. Žádné cloudové analýzy, žádná skrytá telemetrie, žádný prodej údajů.",
+      "en": "Your data never leaves your Mac. Zero cloud analytics, zero hidden telemetry, zero data selling.",
+      "de": "Ihre Daten verlassen Ihr Gerät niemals. Keine Cloud-Analysen, keine Telemetrie, kein Datenverkauf."
+    },
+    "value2Title": { "cs": "Nativní výkon", "en": "Native Performance", "de": "Native Leistung" },
+    "value2Desc": {
+      "cs": "Optimalizováno výhradně ve Swiftu pro Apple Silicon a Intel (Universal 2). Blesková odezva a minimální spotřeba energie.",
+      "en": "Built purely in Swift for Apple Silicon and Intel (Universal 2). Blazing response times and low energy use.",
+      "de": "Rein in Swift für Apple Silicon und Intel entwickelt. Blitzschnelle Reaktion und minimaler Akkuverbrauch."
+    },
+    "value3Title": { "cs": "Promyšlený design", "en": "Thoughtful Design", "de": "Durchdachtes Design" },
+    "value3Desc": {
+      "cs": "Čisté rozhraní plně respektující designové principy macOS. Intuitivní ovládání bez matoucích dialogů a zbytečností.",
+      "en": "Clean interface following macOS Human Interface Guidelines. Intuitive controls without confusing bloat.",
+      "de": "Klare Benutzeroberfläche nach macOS Richtlinien. Intuitive Bedienung ohne verwirrenden Ballast."
+    }
+  }
+}

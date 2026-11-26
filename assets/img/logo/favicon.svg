@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="ChodLabs Icon">
+  <defs>
+    <linearGradient id="clGradIcon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="clGlowIcon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.2"/>
+    </linearGradient>
+    <filter id="shadowIcon" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="14" fill="url(#clGradIcon)" filter="url(#shadowIcon)"/>
+  <path d="M42 22C40 19 36 17 31 17C23 17 18 23 18 32C18 41 23 47 31 47C36 47 40 45 42 42" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M29 32H37C41 32 44 35 44 39V40C44 44 41 47 37 47H30" stroke="url(#clGlowIcon)" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="37" cy="25" r="3.5" fill="#38BDF8"/>
+</svg>

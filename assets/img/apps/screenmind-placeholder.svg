@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="ScreenMind Placeholder Icon">
+  <defs>
+    <linearGradient id="smGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="50%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="smAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#smGrad)" stroke="rgba(255,255,255,0.15)" stroke-width="2"/>
+  <!-- Screen Outline -->
+  <rect x="28" y="26" width="72" height="50" rx="8" stroke="#94A3B8" stroke-width="3" fill="none"/>
+  <line x1="52" y1="82" x2="76" y2="82" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="64" y1="76" x2="64" y2="82" stroke="#94A3B8" stroke-width="3"/>
+  <!-- Mind/Pulse Graphic inside screen -->
+  <path d="M40 51H48L53 40L61 62L69 47L73 51H86" stroke="url(#smAccent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Developmental Ribbon / Badge -->
+  <rect x="20" y="94" width="88" height="20" rx="6" fill="#4338CA"/>
+  <text x="64" y="108" font-family="-apple-system, sans-serif" font-size="9" font-weight="700" fill="#E0E7FF" text-anchor="middle" letter-spacing="0.08em">VE VÝVOJI / IN DEV</text>
+</svg>
