@@ -1,11 +1,12 @@
 /**
- * ChodLabs Main Script — Hardened v1.1.0
+ * ChodLabs Main Script — Hardened v1.2.0 (16DD)
  * Features:
  * - Safe localStorage wrapper (fails closed without throwing on restricted/private browsing)
+ * - URL parameter theme support (?theme=light|dark)
  * - URL parameter language fallback (?lang=cs|en|de)
+ * - Accessible mobile menu with Escape key and outside click handling
  * - Localized accessibility attributes (aria-label on theme button & mobile burger)
  * - Zero external tracking or network calls
- * - Dynamic app catalog extension from apps.json
  */
 
 (function () {
@@ -61,10 +62,22 @@
   const THEME_STORAGE_KEY = "chodlabs-theme";
 
   function getPreferredTheme() {
+    // 1. URL Query parameter override (?theme=light|dark)
+    try {
+      const urlParams = new URLSearchParams(window.location.search);
+      const qTheme = urlParams.get("theme");
+      if (qTheme === "light" || qTheme === "dark") {
+        return qTheme;
+      }
+    } catch (e) {}
+
+    // 2. localStorage
     const savedTheme = safeGetStorage(THEME_STORAGE_KEY);
     if (savedTheme === "light" || savedTheme === "dark") {
       return savedTheme;
     }
+
+    // 3. System preferences
     if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
       return "dark";
     }
@@ -92,11 +105,11 @@
   }
 
   function getSunIcon() {
-    return `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>`;
   }
 
   function getMoonIcon() {
-    return `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`;
   }
 
   // --- 3. LANGUAGE MANAGEMENT ---
@@ -131,7 +144,6 @@
     document.documentElement.setAttribute("data-lang", lang);
     document.documentElement.setAttribute("lang", lang);
 
-    // Update active state in language selector pills
     document.querySelectorAll(".lang-btn").forEach((btn) => {
       const btnLang = btn.getAttribute("data-set-lang");
       if (btnLang === lang) {
@@ -142,27 +154,6 @@
         btn.setAttribute("aria-pressed", "false");
       }
     });
-
-    // Update localized page title if present
-    const titleEl = document.querySelector(`.page-title-${lang}`);
-    if (titleEl && titleEl.textContent) {
-      document.title = titleEl.textContent.trim();
-    }
-
-    // Update theme toggle button aria-label with new language
-    const currentTheme = document.documentElement.getAttribute("data-theme") || "light";
-    applyTheme(currentTheme);
-
-    // Update mobile menu button aria-label
-    const burgerBtn = document.getElementById("mobile-menu-toggle");
-    const mobileNav = document.getElementById("mobile-nav");
-    if (burgerBtn && mobileNav) {
-      const isOpen = mobileNav.classList.contains("open");
-      const labelText = isOpen 
-        ? (I18N_LABELS.menuClose[lang] || I18N_LABELS.menuClose.en)
-        : (I18N_LABELS.menuOpen[lang] || I18N_LABELS.menuOpen.en);
-      burgerBtn.setAttribute("aria-label", labelText);
-    }
   }
 
   function setLanguage(lang) {
@@ -170,13 +161,23 @@
     applyLanguage(lang);
   }
 
-  // --- 4. MOBILE NAVIGATION ---
+  // --- 4. ACCESSIBLE MOBILE NAVIGATION ---
   function setupMobileMenu() {
     const burgerBtn = document.getElementById("mobile-menu-toggle");
     const mobileNav = document.getElementById("mobile-nav");
     if (!burgerBtn || !mobileNav) return;
 
-    burgerBtn.addEventListener("click", () => {
+    function closeMenu() {
+      if (mobileNav.classList.contains("open")) {
+        mobileNav.classList.remove("open");
+        burgerBtn.setAttribute("aria-expanded", "false");
+        const currentLang = document.documentElement.getAttribute("data-lang") || "cs";
+        burgerBtn.setAttribute("aria-label", I18N_LABELS.menuOpen[currentLang] || I18N_LABELS.menuOpen.en);
+      }
+    }
+
+    burgerBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
       const isOpen = mobileNav.classList.toggle("open");
       burgerBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
       const currentLang = document.documentElement.getAttribute("data-lang") || "cs";
@@ -184,6 +185,27 @@
         ? (I18N_LABELS.menuClose[currentLang] || I18N_LABELS.menuClose.en)
         : (I18N_LABELS.menuOpen[currentLang] || I18N_LABELS.menuOpen.en);
       burgerBtn.setAttribute("aria-label", labelText);
+    });
+
+    // Close on Escape
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" || e.key === "Esc") {
+        closeMenu();
+      }
+    });
+
+    // Close on click outside
+    document.addEventListener("click", (e) => {
+      if (!mobileNav.contains(e.target) && !burgerBtn.contains(e.target)) {
+        closeMenu();
+      }
+    });
+
+    // Close on menu link click
+    mobileNav.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        closeMenu();
+      });
     });
   }
 
@@ -209,7 +231,7 @@
       });
     });
 
-    // 3. Setup mobile menu
+    // 3. Setup accessible mobile menu
     setupMobileMenu();
 
     // 4. Listen to system color scheme changes

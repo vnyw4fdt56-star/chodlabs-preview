@@ -19,8 +19,8 @@
   <path d="M42 22C40 19 36 17 31 17C23 17 18 23 18 32C18 41 23 47 31 47C36 47 40 45 42 42" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
   <path d="M29 32H37C41 32 44 35 44 39V40C44 44 41 47 37 47H30" stroke="url(#clGlow)" stroke-width="3.5" stroke-linecap="round"/>
   <circle cx="37" cy="25" r="3.5" fill="#38BDF8"/>
-  <!-- Wordmark Text -->
-  <text x="72" y="40" font-family="-apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif" font-size="28" font-weight="700" fill="currentColor" letter-spacing="-0.03em" class="logo-text-bold">Chod</text>
-  <text x="140" y="40" font-family="-apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif" font-size="28" font-weight="300" fill="currentColor" letter-spacing="-0.01em" class="logo-text-light">Labs</text>
+  <!-- Wordmark Text with valid XML escaping -->
+  <text x="72" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="28" font-weight="700" fill="#F5F5F7" letter-spacing="-0.03em" class="logo-text-bold">Chod</text>
+  <text x="140" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="28" font-weight="300" fill="#A1A1AA" letter-spacing="-0.01em" class="logo-text-light">Labs</text>
   <circle cx="204" cy="38" r="4" fill="#06B6D4"/>
 </svg>

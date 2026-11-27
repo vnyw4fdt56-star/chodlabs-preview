@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none" role="img" aria-label="macOS Window Mockup Placeholder">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" fill="none" role="img" aria-label="macOS Window Mockup">
   <defs>
     <linearGradient id="winBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#1E293B"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+      <stop offset="0%" stop-color="#1C1C1F"/>
+      <stop offset="100%" stop-color="#111113"/>
     </linearGradient>
   </defs>
   <!-- Window Shadow & Frame -->
-  <rect x="10" y="10" width="1180" height="730" rx="16" fill="url(#winBg)" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+  <rect x="8" y="8" width="1184" height="664" rx="16" fill="url(#winBg)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
   <!-- Window Titlebar -->
-  <rect x="10" y="10" width="1180" height="48" rx="16" fill="rgba(255,255,255,0.04)"/>
+  <rect x="8" y="8" width="1184" height="46" rx="16" fill="rgba(255,255,255,0.03)"/>
   <!-- Window Controls (Traffic Lights) -->
-  <circle cx="36" cy="34" r="6.5" fill="#EF4444"/>
-  <circle cx="58" cy="34" r="6.5" fill="#F59E0B"/>
-  <circle cx="80" cy="34" r="6.5" fill="#10B981"/>
+  <circle cx="34" cy="31" r="6" fill="#EF4444"/>
+  <circle cx="54" cy="31" r="6" fill="#F59E0B"/>
+  <circle cx="74" cy="31" r="6" fill="#10B981"/>
   <!-- Title -->
-  <text x="600" y="38" font-family="-apple-system, sans-serif" font-size="14" font-weight="500" fill="#94A3B8" text-anchor="middle">DiskCollage — macOS</text>
-  <!-- Placeholder Inner Content Grid -->
-  <rect x="40" y="80" width="260" height="620" rx="10" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.06)"/>
-  <rect x="330" y="80" width="830" height="620" rx="10" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.06)"/>
-  <!-- Elegant Banner inside window -->
-  <circle cx="745" cy="340" r="44" fill="rgba(99,102,241,0.15)"/>
-  <path d="M730 340L742 352L765 328" stroke="#818CF8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="745" y="420" font-family="-apple-system, sans-serif" font-size="20" font-weight="600" fill="#F1F5F9" text-anchor="middle">Finální snímky obrazovky v plném rozlišení Retina</text>
-  <text x="745" y="450" font-family="-apple-system, sans-serif" font-size="14" fill="#94A3B8" text-anchor="middle">Budou pořízeny během praktického GUI testování na odemčeném Macu (Etapa 16BZ)</text>
+  <text x="600" y="35" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500" fill="#A1A1AA" text-anchor="middle">macOS</text>
+  <!-- Content Columns -->
+  <rect x="36" y="72" width="260" height="572" rx="10" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.05)"/>
+  <rect x="320" y="72" width="844" height="572" rx="10" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.05)"/>
+  <!-- Elegant Center Graphic -->
+  <circle cx="742" cy="320" r="40" fill="rgba(75, 145, 241, 0.12)"/>
+  <path d="M728 320L739 331L759 310" stroke="#4B91F1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="742" y="392" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="600" fill="#F5F5F7" text-anchor="middle">Nativní uživatelské rozhraní macOS</text>
+  <text x="742" y="420" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#8E8E93" text-anchor="middle">Čistý, přehledný a rychlý software navržený výhradně pro Mac</text>
 </svg>

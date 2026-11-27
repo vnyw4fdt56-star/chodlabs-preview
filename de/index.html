@@ -32,7 +32,7 @@
       "@id": "https://chodlabs.com/#organization",
       "name": "ChodLabs",
       "url": "https://chodlabs.com/",
-      "logo": "https://chodlabs.com/assets/img/logo/chodlabs-logo.svg"
+      "logo": "https://chodlabs.com/assets/img/logo/chodlabs-icon.svg"
     }
   ]
 }
@@ -48,7 +48,24 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a href="../de/index.html" class="brand-link" aria-label="ChodLabs">
-        <img src="../assets/img/logo/chodlabs-logo.svg" alt="ChodLabs" class="brand-logo-img">
+        <span class="brand-logo-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="32" height="32" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="clGradHead" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="clGlowHead" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="14" fill="url(#clGradHead)"/>
+  <path d="M42 22C40 19 36 17 31 17C23 17 18 23 18 32C18 41 23 47 31 47C36 47 40 45 42 42" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M29 32H37C41 32 44 35 44 39V40C44 44 41 47 37 47H30" stroke="url(#clGlowHead)" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="37" cy="25" r="3.5" fill="#38BDF8"/>
+</svg></span>
+        <span class="brand-text"><span class="brand-text-bold">Chod</span><span class="brand-text-light">Labs</span><span class="brand-text-dot"></span></span>
       </a>
       <nav class="nav-links" aria-label="Main Navigation">
         <a href="../de/index.html" class="nav-link">Startseite</a>
@@ -57,16 +74,16 @@
         <a href="../de/about/index.html" class="nav-link">Über uns</a>
         </nav>
       <div class="nav-controls">
-        <div class="lang-selector" role="group" aria-label="Language Selector">
+        <div class="lang-selector lang-switcher" role="group" aria-label="Language Selector">
           <a href="../cs/index.html" class="lang-btn " data-set-lang="cs" aria-pressed="false">CS</a>
 <a href="../en/index.html" class="lang-btn " data-set-lang="en" aria-pressed="false">EN</a>
 <a href="../de/index.html" class="lang-btn active" data-set-lang="de" aria-pressed="true">DE</a>
         </div>
         <button type="button" class="theme-toggle-btn" id="theme-toggle" aria-label="Farbschema wechseln">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
         <button type="button" class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Menü öffnen" aria-expanded="false">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
       </div>
     </div>
@@ -78,18 +95,13 @@
         <li><a href="../de/about/index.html" class="mobile-nav-link">Über uns</a></li>
         <li></li>
       </ul>
-      <div style="padding-top: 16px; border-top: 1px solid var(--border-subtle); display: flex; gap: 8px;">
-        <a href="../cs/index.html" class="lang-btn " data-set-lang="cs" aria-pressed="false">CS</a>
-<a href="../en/index.html" class="lang-btn " data-set-lang="en" aria-pressed="false">EN</a>
-<a href="../de/index.html" class="lang-btn active" data-set-lang="de" aria-pressed="true">DE</a>
-      </div>
     </div>
   </header>
   <main>
 <section class="hero">
   <div class="container">
     <div class="hero-pill">
-      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
       <span>ChodLabs Anwendungs-Ökosystem</span>
     </div>
     <h1 class="hero-title">
@@ -102,22 +114,71 @@
     </div>
   </div>
 </section>
-<section class="section" style="background-color: var(--bg-surface); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+
+<section class="section" style="padding-top: 8px; padding-bottom: 36px;">
+  <div class="container">
+    <div class="section-header" style="text-align: left; margin-bottom: 24px;">
+      <h2 class="section-title">Unsere Anwendungen</h2>
+      <p class="section-desc">Werkzeuge für hohe Leistung, Sicherheit und intuitive Workflows auf macOS.</p>
+    </div>
+    <div class="cards-grid">
+      <article class="app-card" id="featured-diskcollage">
+  <div class="app-card-header">
+    <img src="../assets/img/apps/diskcollage.png" alt="DiskCollage Icon" class="app-card-icon">
+    <div class="app-card-info">
+      <h3 class="app-card-title">DiskCollage</h3>
+      <div class="app-card-badges">
+        <span class="badge badge-coming">In Vorbereitung</span>
+        <span class="badge badge-lite">macOS 13.0+</span>
+      </div>
+    </div>
+  </div>
+  <div class="app-card-body">
+    <p class="app-card-desc">Modernes und sicheres Tool zur Speicheranalyse, Auffinden großer Dateien, Duplikate und ähnlicher Fotos auf macOS.</p>
+  </div>
+  <div class="app-card-actions">
+    <a href="../de/diskcollage/index.html" class="btn btn-primary" style="flex:1;">Details</a>
+    <a href="../de/diskcollage/support/index.html" class="btn btn-secondary">Hilfe</a>
+  </div>
+</article><article class="app-card" id="featured-screenmind">
+  <div class="app-card-header">
+    <img src="../assets/img/apps/screenmind-placeholder.svg" alt="ScreenMind Icon" class="app-card-icon">
+    <div class="app-card-info">
+      <h3 class="app-card-title">ScreenMind</h3>
+      <div class="app-card-badges">
+        <span class="badge badge-dev">In Entwicklung</span>
+        <span class="badge badge-lite">macOS</span>
+      </div>
+    </div>
+  </div>
+  <div class="app-card-body">
+    <p class="app-card-desc">Kommende neue macOS-Anwendung. Weitere Informationen und verifizierte Parameter werden nach Abschluss interner Entwicklungsphasen vorgestellt.</p>
+  </div>
+  <div class="app-card-actions">
+    <a href="../de/screenmind/index.html" class="btn btn-primary" style="flex:1;">Details</a>
+    <a href="../de/screenmind/support/index.html" class="btn btn-secondary">Hilfe</a>
+  </div>
+</article>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top: 16px; padding-bottom: 48px;">
   <div class="container">
     <div class="features-grid">
       <div class="feature-box">
         <div class="feature-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-        <h3 class="feature-title">100% Datenschutz</h3>
-        <p class="feature-desc">Ihre Daten verlassen Ihr Gerät niemals. Keine Cloud-Analysen, keine Telemetrie, kein Datenverkauf.</p>
+        <h3 class="feature-title">Datenschutz auf dem Gerät</h3>
+        <p class="feature-desc">Die Dateianalyse erfolgt rein lokal auf Ihrem Mac. Keine Cloud-Analysen, keine Telemetrie, kein Datenverkauf.</p>
       </div>
       <div class="feature-box">
         <div class="feature-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/></svg></div>
-        <h3 class="feature-title">Native Leistung</h3>
+        <h3 class="feature-title">Native Leistung in Swift</h3>
         <p class="feature-desc">Rein in Swift für Apple Silicon und Intel entwickelt. Blitzschnelle Reaktion und minimaler Akkuverbrauch.</p>
       </div>
       <div class="feature-box">
         <div class="feature-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
-        <h3 class="feature-title">Durchdachtes Design</h3>
+        <h3 class="feature-title">Durchdachtes klares Design</h3>
         <p class="feature-desc">Klare Benutzeroberfläche nach macOS Richtlinien. Intuitive Bedienung ohne verwirrenden Ballast.</p>
       </div>
     </div>
@@ -126,43 +187,49 @@
   </main>
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="../de/index.html" class="brand-link" style="margin-bottom: 12px;">
-            <img src="../assets/img/logo/chodlabs-logo.svg" alt="ChodLabs" style="height: 30px;">
+      <div class="footer-top">
+        <div class="footer-brand-block">
+          <a href="../de/index.html" class="brand-link" aria-label="ChodLabs">
+            <span class="brand-logo-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="28" height="28" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="clGradFoot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="14" fill="url(#clGradFoot)"/>
+  <path d="M42 22C40 19 36 17 31 17C23 17 18 23 18 32C18 41 23 47 31 47C36 47 40 45 42 42" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M29 32H37C41 32 44 35 44 39V40C44 44 41 47 37 47H30" stroke="#818CF8" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="37" cy="25" r="3.5" fill="#38BDF8"/>
+</svg></span>
+            <span class="brand-text"><span class="brand-text-bold">Chod</span><span class="brand-text-light">Labs</span><span class="brand-text-dot"></span></span>
           </a>
-          <p>Intelligente, zuverlässige und sichere Anwendungen für das Apple-Ökosystem. 100% Datenschutz auf dem Gerät.</p>
-          <div class="privacy-badge">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-            <span>Kein Tracking oder Telemetrie</span>
-          </div>
+          <p>Moderne, zuverlässige und sichere Software für den Mac mit Fokus auf Datenschutz und klares Design.</p>
         </div>
-        <div class="footer-col">
-          <h4>Apps</h4>
-          <ul class="footer-links">
-            <li><a href="../de/diskcollage/index.html">DiskCollage</a></li>
-            <li><a href="../de/screenmind/index.html">ScreenMind</a></li>
-            <li><a href="../de/apps/index.html">Alle Apps</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Support</h4>
-          <ul class="footer-links">
-            <li><a href="../de/support/index.html">Hilfebereich</a></li>
-            <li><a href="../de/diskcollage/support/index.html">DiskCollage FAQ</a></li>
-            <li></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Über uns</h4>
-          <ul class="footer-links">
-            <li><a href="../de/about/index.html">Über ChodLabs</a></li>
+        <div class="footer-nav-groups">
+          <div class="footer-col">
+            <h4>Apps</h4>
+            <ul class="footer-links">
+              <li><a href="../de/diskcollage/index.html">DiskCollage</a></li>
+              <li><a href="../de/screenmind/index.html">ScreenMind</a></li>
+              <li><a href="../de/apps/index.html">Alle Apps</a></li>
             </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Hilfe &amp; Info</h4>
+            <ul class="footer-links">
+              <li><a href="../de/support/index.html">Hilfebereich</a></li>
+              <li><a href="../de/diskcollage/support/index.html">DiskCollage FAQ</a></li>
+              <li><a href="../de/about/index.html">Über ChodLabs</a></li>
+              <li></li>
+            </ul>
+          </div>
         </div>
       </div>
       <div class="footer-bottom">
         <div>&copy; 2026 ChodLabs. Alle Rechte vorbehalten.</div>
-        <div style="font-size: 0.75rem;">Statische Website auf GitHub Pages gehostet ohne externe Abhängigkeiten.</div>
+        <div>Lokale Verarbeitung ohne Telemetrie</div>
       </div>
     </div>
   </footer>

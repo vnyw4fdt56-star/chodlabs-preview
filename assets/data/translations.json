@@ -8,14 +8,14 @@
   },
   "footer": {
     "tagline": {
-      "cs": "Chytré, spolehlivé a bezpečné aplikace navržené pro ekosystém Apple. 100% soukromí bez sledování.",
-      "en": "Smart, reliable, and secure applications designed for the Apple ecosystem. 100% on-device privacy.",
-      "de": "Intelligente, zuverlässige und sichere Anwendungen für das Apple-Ökosystem. 100% Datenschutz auf dem Gerät."
+      "cs": "Moderní, spolehlivý a bezpečný software pro Mac s důrazem na soukromí a čisté rozhraní.",
+      "en": "Modern, reliable, and secure software for Mac crafted with on-device privacy and clean design.",
+      "de": "Moderne, zuverlässige und sichere Software für den Mac mit Fokus auf Datenschutz und klares Design."
     },
     "zeroTracking": {
-      "cs": "Bez sledování a telemetrie",
-      "en": "Zero tracking or telemetry",
-      "de": "Kein Tracking oder Telemetrie"
+      "cs": "Lokální zpracování bez telemetrie",
+      "en": "On-device processing without telemetry",
+      "de": "Lokale Verarbeitung ohne Telemetrie"
     },
     "allApps": { "cs": "Všechny aplikace", "en": "All Apps", "de": "Alle Apps" },
     "supportHub": { "cs": "Centrum podpory", "en": "Support Hub", "de": "Hilfebereich" },
@@ -24,9 +24,9 @@
     "privacyPolicy": { "cs": "Zásady soukromí", "en": "Privacy Policy", "de": "Datenschutz" },
     "copyright": { "cs": "Všechna práva vyhrazena.", "en": "All rights reserved.", "de": "Alle Rechte vorbehalten." },
     "hostingNotice": {
-      "cs": "Statický web hostovaný na GitHub Pages bez externích závislostí.",
-      "en": "Static website hosted on GitHub Pages with zero external dependencies.",
-      "de": "Statische Website auf GitHub Pages gehostet ohne externe Abhängigkeiten."
+      "cs": "",
+      "en": "",
+      "de": ""
     }
   },
   "home": {
@@ -54,22 +54,28 @@
     },
     "btnExplore": { "cs": "Prozkoumat aplikace", "en": "Explore Apps", "de": "Apps entdecken" },
     "btnMeetDiskCollage": { "cs": "Představení DiskCollage", "en": "Meet DiskCollage", "de": "DiskCollage ansehen" },
-    "value1Title": { "cs": "100% Soukromí", "en": "100% Privacy", "de": "100% Datenschutz" },
-    "value1Desc": {
-      "cs": "Vaše data nikdy neopouštějí zařízení. Žádné cloudové analýzy, žádná skrytá telemetrie, žádný prodej údajů.",
-      "en": "Your data never leaves your Mac. Zero cloud analytics, zero hidden telemetry, zero data selling.",
-      "de": "Ihre Daten verlassen Ihr Gerät niemals. Keine Cloud-Analysen, keine Telemetrie, kein Datenverkauf."
+    "featuredTitle": { "cs": "Naše aplikace", "en": "Our Applications", "de": "Unsere Anwendungen" },
+    "featuredDesc": {
+      "cs": "Nástroje navržené pro vysoký výkon, bezpečnost a intuitivní ovládání na macOS.",
+      "en": "Tools built for high performance, security, and intuitive workflow on macOS.",
+      "de": "Werkzeuge für hohe Leistung, Sicherheit und intuitive Workflows auf macOS."
     },
-    "value2Title": { "cs": "Nativní výkon", "en": "Native Performance", "de": "Native Leistung" },
+    "value1Title": { "cs": "Důsledná ochrana soukromí", "en": "On-Device Privacy", "de": "Datenschutz auf dem Gerät" },
+    "value1Desc": {
+      "cs": "Analýza probíhá výhradně lokálně na vašem Macu. Žádné cloudové analýzy, žádná skrytá telemetrie, žádný prodej údajů.",
+      "en": "File analysis takes place strictly on your Mac. Zero cloud analytics, zero hidden telemetry, zero data sales.",
+      "de": "Die Dateianalyse erfolgt rein lokal auf Ihrem Mac. Keine Cloud-Analysen, keine Telemetrie, kein Datenverkauf."
+    },
+    "value2Title": { "cs": "Nativní výkon ve Swiftu", "en": "Native Swift Performance", "de": "Native Leistung in Swift" },
     "value2Desc": {
       "cs": "Optimalizováno výhradně ve Swiftu pro Apple Silicon a Intel (Universal 2). Blesková odezva a minimální spotřeba energie.",
       "en": "Built purely in Swift for Apple Silicon and Intel (Universal 2). Blazing response times and low energy use.",
       "de": "Rein in Swift für Apple Silicon und Intel entwickelt. Blitzschnelle Reaktion und minimaler Akkuverbrauch."
     },
-    "value3Title": { "cs": "Promyšlený design", "en": "Thoughtful Design", "de": "Durchdachtes Design" },
+    "value3Title": { "cs": "Promyšlený minimalistický design", "en": "Thoughtful Clean Design", "de": "Durchdachtes klares Design" },
     "value3Desc": {
       "cs": "Čisté rozhraní plně respektující designové principy macOS. Intuitivní ovládání bez matoucích dialogů a zbytečností.",
-      "en": "Clean interface following macOS Human Interface Guidelines. Intuitive controls without confusing bloat.",
+      "en": "Clean interface following macOS design standards. Intuitive controls without confusing clutter.",
       "de": "Klare Benutzeroberfläche nach macOS Richtlinien. Intuitive Bedienung ohne verwirrenden Ballast."
     }
   }

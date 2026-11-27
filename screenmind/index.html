@@ -3,18 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ScreenMind — Ve vývoji | ChodLabs</title>
-  <span class="page-title-cs" style="display:none">ScreenMind — Ve vývoji | ChodLabs</span>
-  <span class="page-title-en" style="display:none">ScreenMind — In Development | ChodLabs</span>
-  <span class="page-title-de" style="display:none">ScreenMind — In Entwicklung | ChodLabs</span>
-  <meta name="description" content="Připravovaná aplikace ScreenMind pro macOS od ChodLabs.">
+  <title>ScreenMind — Inteligentní kontextový asistent pro macOS | ChodLabs</title>
+  <meta name="description" content="Připravovaná nová aplikace pro Mac. Více informací a ověřené parametry představíme po dokončení interních fází vývoje.">
   <meta name="robots" content="noindex, nofollow">
-    <meta property="og:type" content="website">
-  <meta property="og:title" content="ScreenMind — Ve vývoji | ChodLabs">
-  <meta property="og:description" content="Připravovaná aplikace ScreenMind pro macOS od ChodLabs.">
-  <meta property="og:image" content="../assets/img/apps/diskcollage.png">
+            <meta property="og:type" content="website">
+  <meta property="og:title" content="ScreenMind — Inteligentní kontextový asistent pro macOS | ChodLabs">
+  <meta property="og:description" content="Připravovaná nová aplikace pro Mac. Více informací a ověřené parametry představíme po dokončení interních fází vývoje.">
+  <meta property="og:url" content="https://chodlabs.com/cs/screenmind/">
+  <meta property="og:image" content="../assets/img/logo/chodlabs-icon.svg">
+  <meta property="og:site_name" content="ChodLabs">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self';">
   <link rel="icon" type="image/svg+xml" href="../assets/img/logo/favicon.svg">
   <link rel="stylesheet" href="../assets/css/style.css">
+
 </head>
 <body>
 <div class="preview-banner" role="status">
@@ -25,165 +26,137 @@
 </div>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a href="../index.html" class="brand-link" aria-label="ChodLabs Home">
-        <img src="../assets/img/logo/chodlabs-logo.svg" alt="ChodLabs" class="brand-logo-img">
+      <a href="../cs/index.html" class="brand-link" aria-label="ChodLabs">
+        <span class="brand-logo-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="32" height="32" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="clGradHead" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="clGlowHead" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="14" fill="url(#clGradHead)"/>
+  <path d="M42 22C40 19 36 17 31 17C23 17 18 23 18 32C18 41 23 47 31 47C36 47 40 45 42 42" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M29 32H37C41 32 44 35 44 39V40C44 44 41 47 37 47H30" stroke="url(#clGlowHead)" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="37" cy="25" r="3.5" fill="#38BDF8"/>
+</svg></span>
+        <span class="brand-text"><span class="brand-text-bold">Chod</span><span class="brand-text-light">Labs</span><span class="brand-text-dot"></span></span>
       </a>
       <nav class="nav-links" aria-label="Main Navigation">
-        <a href="../index.html" class="nav-link"><span class="lang-cs">Domů</span><span class="lang-en">Home</span><span class="lang-de">Startseite</span></a>
-        <a href="../apps/index.html" class="nav-link"><span class="lang-cs">Aplikace</span><span class="lang-en">Apps</span><span class="lang-de">Apps</span></a>
-        <a href="../support/index.html" class="nav-link"><span class="lang-cs">Podpora</span><span class="lang-en">Support</span><span class="lang-de">Support</span></a>
-        <a href="../about/index.html" class="nav-link"><span class="lang-cs">O nás</span><span class="lang-en">About</span><span class="lang-de">Über uns</span></a>
+        <a href="../cs/index.html" class="nav-link">Domů</a>
+        <a href="../cs/apps/index.html" class="nav-link">Aplikace</a>
+        <a href="../cs/support/index.html" class="nav-link">Podpora</a>
+        <a href="../cs/about/index.html" class="nav-link">O nás</a>
         </nav>
       <div class="nav-controls">
-        <div class="lang-selector" role="group" aria-label="Language Selector">
-          <button type="button" class="lang-btn" data-set-lang="cs" aria-pressed="true">CS</button>
-          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
-          <button type="button" class="lang-btn" data-set-lang="de" aria-pressed="false">DE</button>
+        <div class="lang-selector lang-switcher" role="group" aria-label="Language Selector">
+          <a href="../cs/screenmind/index.html" class="lang-btn active" data-set-lang="cs" aria-pressed="true">CS</a>
+<a href="../en/screenmind/index.html" class="lang-btn " data-set-lang="en" aria-pressed="false">EN</a>
+<a href="../de/screenmind/index.html" class="lang-btn " data-set-lang="de" aria-pressed="false">DE</a>
         </div>
-        <button type="button" class="theme-toggle-btn" id="theme-toggle" aria-label="Přepnout režim">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <button type="button" class="theme-toggle-btn" id="theme-toggle" aria-label="Přepnout režim zobrazení">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
         <button type="button" class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Otevřít nabídku" aria-expanded="false">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
       </div>
     </div>
     <div class="mobile-nav" id="mobile-nav">
       <ul class="mobile-nav-links">
-        <li><a href="../index.html" class="mobile-nav-link"><span class="lang-cs">Domů</span><span class="lang-en">Home</span><span class="lang-de">Startseite</span></a></li>
-        <li><a href="../apps/index.html" class="mobile-nav-link"><span class="lang-cs">Aplikace</span><span class="lang-en">Apps</span><span class="lang-de">Apps</span></a></li>
-        <li><a href="../support/index.html" class="mobile-nav-link"><span class="lang-cs">Podpora</span><span class="lang-en">Support</span><span class="lang-de">Support</span></a></li>
-        <li><a href="../about/index.html" class="mobile-nav-link"><span class="lang-cs">O nás</span><span class="lang-en">About</span><span class="lang-de">Über uns</span></a></li>
+        <li><a href="../cs/index.html" class="mobile-nav-link">Domů</a></li>
+        <li><a href="../cs/apps/index.html" class="mobile-nav-link">Aplikace</a></li>
+        <li><a href="../cs/support/index.html" class="mobile-nav-link">Podpora</a></li>
+        <li><a href="../cs/about/index.html" class="mobile-nav-link">O nás</a></li>
         <li></li>
       </ul>
     </div>
   </header>
   <main>
-    <section class="section" style="padding-top: 48px;">
-      <div class="container">
-        <div class="breadcrumbs">
-          <a href="../index.html"><span class="lang-cs">Domů</span><span class="lang-en">Home</span><span class="lang-de">Startseite</span></a>
-          <span>/</span>
-          <a href="../apps/index.html"><span class="lang-cs">Aplikace</span><span class="lang-en">Apps</span><span class="lang-de">Apps</span></a>
-          <span>/</span>
-          <span class="current">ScreenMind</span>
+<section class="section" style="padding-top: 32px;">
+  <div class="container">
+    <div class="breadcrumbs">
+  <a href="../cs/index.html">Domů</a>
+  <span>/</span>
+  <a href="../cs/apps/index.html">Aplikace</a>
+  <span>/</span>
+  <span class="current">ScreenMind</span>
+</div>
+    <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 24px; flex-wrap: wrap;">
+      <img src="../assets/img/apps/screenmind-placeholder.svg" alt="ScreenMind Icon" style="width: 80px; height: 80px; border-radius: 20px; box-shadow: var(--shadow-md);">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px; flex-wrap: wrap;">
+          <h1 style="font-size: clamp(1.85rem, 4vw, 2.75rem); font-weight: 800; letter-spacing: -0.03em;">ScreenMind</h1>
+          <span class="badge badge-dev">Ve vývoji</span>
+          <span class="badge badge-lite">macOS</span>
+          <span class="badge badge-lite">Universal 2 (Apple Silicon &amp; Intel)</span>
         </div>
-
-        <div style="display: flex; align-items: center; gap: 28px; margin-bottom: 32px; flex-wrap: wrap;">
-          <img src="../assets/img/apps/screenmind-placeholder.svg" alt="ScreenMind Placeholder Icon" style="width: 100px; height: 100px; border-radius: 24px; box-shadow: var(--shadow-lg);">
-          <div>
-            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px; flex-wrap: wrap;">
-              <h1 style="font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; letter-spacing: -0.03em;">ScreenMind</h1>
-              <span class="badge badge-dev lang-cs">Ve vývoji</span>
-              <span class="badge badge-dev lang-en">In Development</span>
-              <span class="badge badge-dev lang-de">In Entwicklung</span>
-              <span class="badge badge-lite">macOS</span>
-            </div>
-            <p style="font-size: 1.25rem; color: var(--text-secondary); font-weight: 500;">
-              <span class="lang-cs">Inteligentní kontextový asistent pro macOS</span>
-              <span class="lang-en">Intelligent contextual assistant for macOS</span>
-              <span class="lang-de">Intelligenter kontextueller Assistent für macOS</span>
-            </p>
-          </div>
-        </div>
-
-        <div class="callout callout-info" style="margin: 36px 0;">
-          <div class="callout-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-          </div>
-          <div class="callout-text">
-            <h4 class="lang-cs">Stav vývoje projektu</h4>
-            <h4 class="lang-en">Project Development Status</h4>
-            <h4 class="lang-de">Entwicklungsstatus des Projekts</h4>
-            <p class="lang-cs">Aplikace ScreenMind je v současné době v aktivním interním vývoji týmu ChodLabs. Na této stránce budou zveřejněny ověřené parametry, systémové požadavky, přesné funkce a ukázky rozhraní, jakmile projekt projde interními fázemi testování spolehlivosti.</p>
-            <p class="lang-en">ScreenMind is currently under active internal development at ChodLabs. Verified specifications, features, and UI previews will be published here once internal reliability testing is completed.</p>
-            <p class="lang-de">ScreenMind befindet sich in aktiver interner Entwicklung. Verifizierte Spezifikationen und Vorschauen werden nach Abschluss interner Tests veröffentlicht.</p>
-          </div>
-        </div>
-
-        <div class="features-grid" style="margin-top: 36px;">
-          <div class="feature-box">
-            <h3 class="feature-title lang-cs">Plánované principy</h3>
-            <h3 class="feature-title lang-en">Planned Principles</h3>
-            <h3 class="feature-title lang-de">Geplante Prinzipien</h3>
-            <p class="feature-desc lang-cs">Stejně jako u DiskCollage bude ScreenMind postaven na přísných zásadách lokálního zpracování dat na zařízení uživatele bez zbytečného síťového odesílání.</p>
-            <p class="feature-desc lang-en">Like DiskCollage, ScreenMind is being designed around strict on-device data processing principles with zero unneeded network routing.</p>
-            <p class="feature-desc lang-de">Wie DiskCollage wird ScreenMind nach dem Prinzip der rein lokalen Datenverarbeitung ohne unnötigen Netzwerkverkehr entwickelt.</p>
-          </div>
-
-          <div class="feature-box">
-            <h3 class="feature-title lang-cs">Dostupnost</h3>
-            <h3 class="feature-title lang-en">Availability</h3>
-            <h3 class="feature-title lang-de">Verfügbarkeit</h3>
-            <p class="feature-desc lang-cs">Platforma: macOS (Apple Silicon a Intel). Přesný termín vydání a podrobné informace o distribuci budou oznámeny později.</p>
-            <p class="feature-desc lang-en">Target platform: macOS (Apple Silicon and Intel). Release dates and distribution details will be announced in due course.</p>
-            <p class="feature-desc lang-de">Zielplattform: macOS (Apple Silicon und Intel). Veröffentlichungstermine werden zu gegebener Zeit bekannt gegeben.</p>
-          </div>
-        </div>
-
-        <div style="display: flex; gap: 16px; margin-top: 48px; flex-wrap: wrap;">
-          <a href="../apps/index.html" class="btn btn-outline">
-            <span class="lang-cs">Zpět na katalog aplikací</span>
-            <span class="lang-en">Back to App Catalog</span>
-            <span class="lang-de">Zurück zum App-Katalog</span>
-          </a>
-        </div>
+        <p style="font-size: 1.125rem; color: var(--text-secondary); font-weight: 500;">Inteligentní kontextový asistent pro macOS</p>
       </div>
-    </section>
+    </div>
+    <div style="max-width: 840px; margin-bottom: 24px;">
+      <p class="section-desc">Připravovaná nová aplikace pro Mac. Více informací a ověřené parametry představíme po dokončení interních fází vývoje.</p>
+    </div>
+    <div style="display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap;">
+  <div class="btn-appstore-disabled" role="status" aria-label="Připravujeme pro Mac App Store">
+  <svg viewBox="0 0 170 170" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.35.13-9.16-1.9-14.42-6.08-3.69-3.04-7.67-7.81-11.96-14.34-5.78-8.83-10.28-18.73-13.5-29.7-3.22-10.97-4.83-21.57-4.83-31.8 0-15.42 3.8-28.07 11.4-37.95 7.6-9.88 17.2-14.93 28.8-15.15 4.9 0 10.2 1.25 15.9 3.75 5.7 2.5 9.7 3.82 12 3.96 1.7-.14 5.9-1.5 12.6-4.08 6.7-2.58 12.4-3.72 17.1-3.42 13 .84 23.3 5.56 30.9 14.15-11.4 6.9-17 16.5-16.8 28.8.2 9.6 3.9 17.5 11.1 23.7 7.2 6.2 15.6 9.7 25.2 10.5-2.2 6.6-4.9 13.3-8.1 20.1zM119.22 31.05c0-7.3 2.6-14.1 7.8-20.4 5.2-6.3 11.6-10.1 19.2-11.4.1 1.2.2 2.3.2 3.3 0 7.1-2.8 14-8.4 20.7-5.6 6.7-12.5 10.5-20.7 11.4-.4-1.2-.6-2.4-.6-3.6z"/></svg>
+  <span>Připravujeme pro Mac App Store</span>
+</div>
+  <a href="../cs/screenmind/support/index.html" class="btn btn-primary">Uživatelská příručka a FAQ</a></div>
+    
+    
+  </div>
+</section>
   </main>
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="../index.html" class="brand-link" style="margin-bottom: 12px;">
-            <img src="../assets/img/logo/chodlabs-logo.svg" alt="ChodLabs" style="height: 30px;">
+      <div class="footer-top">
+        <div class="footer-brand-block">
+          <a href="../cs/index.html" class="brand-link" aria-label="ChodLabs">
+            <span class="brand-logo-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="28" height="28" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="clGradFoot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="14" fill="url(#clGradFoot)"/>
+  <path d="M42 22C40 19 36 17 31 17C23 17 18 23 18 32C18 41 23 47 31 47C36 47 40 45 42 42" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M29 32H37C41 32 44 35 44 39V40C44 44 41 47 37 47H30" stroke="#818CF8" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="37" cy="25" r="3.5" fill="#38BDF8"/>
+</svg></span>
+            <span class="brand-text"><span class="brand-text-bold">Chod</span><span class="brand-text-light">Labs</span><span class="brand-text-dot"></span></span>
           </a>
-          <p class="lang-cs">Chytré, spolehlivé a bezpečné aplikace navržené pro ekosystém Apple. 100% soukromí bez sledování.</p>
-          <p class="lang-en">Smart, reliable, and secure applications designed for the Apple ecosystem. 100% on-device privacy.</p>
-          <p class="lang-de">Intelligente, zuverlässige und sichere Anwendungen für das Apple-Ökosystem. 100% Datenschutz auf dem Gerät.</p>
-          <div class="privacy-badge">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-            <span class="lang-cs">Bez sledování a telemetrie</span>
-            <span class="lang-en">Zero tracking or telemetry</span>
-            <span class="lang-de">Kein Tracking oder Telemetrie</span>
-          </div>
+          <p>Moderní, spolehlivý a bezpečný software pro Mac s důrazem na soukromí a čisté rozhraní.</p>
         </div>
-        <div class="footer-col">
-          <h4 class="lang-cs">Aplikace</h4>
-          <h4 class="lang-en">Apps</h4>
-          <h4 class="lang-de">Apps</h4>
-          <ul class="footer-links">
-            <li><a href="../diskcollage/index.html">DiskCollage</a></li>
-            <li><a href="../screenmind/index.html">ScreenMind</a></li>
-            <li><a href="../apps/index.html"><span class="lang-cs">Všechny aplikace</span><span class="lang-en">All Apps</span><span class="lang-de">Alle Apps</span></a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4 class="lang-cs">Podpora</h4>
-          <h4 class="lang-en">Support</h4>
-          <h4 class="lang-de">Support</h4>
-          <ul class="footer-links">
-            <li><a href="../support/index.html"><span class="lang-cs">Centrum podpory</span><span class="lang-en">Support Hub</span><span class="lang-de">Hilfebereich</span></a></li>
-            <li><a href="../diskcollage/support/index.html"><span class="lang-cs">DiskCollage podpora</span><span class="lang-en">DiskCollage Support</span><span class="lang-de">DiskCollage Hilfe</span></a></li>
-            <li></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4 class="lang-cs">Společnost</h4>
-          <h4 class="lang-en">Company</h4>
-          <h4 class="lang-de">Unternehmen</h4>
-          <ul class="footer-links">
-            <li><a href="../about/index.html"><span class="lang-cs">O ChodLabs</span><span class="lang-en">About ChodLabs</span><span class="lang-de">Über ChodLabs</span></a></li>
+        <div class="footer-nav-groups">
+          <div class="footer-col">
+            <h4>Aplikace</h4>
+            <ul class="footer-links">
+              <li><a href="../cs/diskcollage/index.html">DiskCollage</a></li>
+              <li><a href="../cs/screenmind/index.html">ScreenMind</a></li>
+              <li><a href="../cs/apps/index.html">Všechny aplikace</a></li>
             </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Podpora &amp; O nás</h4>
+            <ul class="footer-links">
+              <li><a href="../cs/support/index.html">Centrum podpory</a></li>
+              <li><a href="../cs/diskcollage/support/index.html">DiskCollage FAQ</a></li>
+              <li><a href="../cs/about/index.html">O ChodLabs</a></li>
+              <li></li>
+            </ul>
+          </div>
         </div>
       </div>
       <div class="footer-bottom">
-        <div>&copy; 2026 ChodLabs. <span class="lang-cs">Všechna práva vyhrazena.</span><span class="lang-en">All rights reserved.</span><span class="lang-de">Alle Rechte vorbehalten.</span></div>
-        <div style="font-size: 0.75rem;">
-          <span class="lang-cs">Statický web hostovaný na GitHub Pages bez externích závislostí.</span>
-          <span class="lang-en">Static website hosted on GitHub Pages with zero external dependencies.</span>
-          <span class="lang-de">Statische Website auf GitHub Pages gehostet ohne externe Abhängigkeiten.</span>
-        </div>
+        <div>&copy; 2026 ChodLabs. Všechna práva vyhrazena.</div>
+        <div>Lokální zpracování bez telemetrie</div>
       </div>
     </div>
   </footer>
