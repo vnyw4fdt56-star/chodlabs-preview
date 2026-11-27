@@ -203,33 +203,51 @@ img, svg {
   gap: 12px;
 }
 
-/* Brand Link: Inline Logo + Real HTML Text */
+/* Brand Link: Trajectory Logo Dual Theme (16DE) */
 .brand-link {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  color: var(--text-primary);
   text-decoration: none;
   flex-shrink: 0;
+  transition: opacity 0.15s ease;
 }
 
 .brand-link:hover {
-  opacity: 0.9;
+  opacity: 0.88;
 }
 
+.brand-logo {
+  height: 34px;
+  width: auto;
+  max-width: 100%;
+  display: block;
+}
+
+/* Dark mode by default */
+:root .brand-logo.logo-dark,
+[data-theme="dark"] .brand-logo.logo-dark {
+  display: block !important;
+}
+
+:root .brand-logo.logo-light,
+[data-theme="dark"] .brand-logo.logo-light {
+  display: none !important;
+}
+
+/* Light mode */
+[data-theme="light"] .brand-logo.logo-dark {
+  display: none !important;
+}
+
+[data-theme="light"] .brand-logo.logo-light {
+  display: block !important;
+}
+
+/* Fallback legacy classes */
 .brand-logo-mark {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
-  flex-shrink: 0;
-}
-
-.brand-logo-mark svg {
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
 }
 
 .brand-text {
@@ -823,6 +841,10 @@ main {
   max-width: 320px;
 }
 
+.footer-brand-block .brand-logo {
+  height: 30px;
+}
+
 .footer-brand-block p {
   margin-top: 10px;
   font-size: 0.875rem;
@@ -924,6 +946,12 @@ main {
     padding-left: 14px;
     padding-right: 14px;
   }
+  .brand-logo {
+    height: 28px;
+  }
+  .footer-brand-block .brand-logo {
+    height: 26px;
+  }
   .brand-text {
     font-size: 1.0625rem;
   }
@@ -933,7 +961,7 @@ main {
   }
 }
 
-/* Stage 16DD Preview Banner */
+/* Stage 16DE Preview Banner */
 .preview-banner {
   background: var(--bg-surface);
   border-bottom: 1px solid var(--border-subtle);

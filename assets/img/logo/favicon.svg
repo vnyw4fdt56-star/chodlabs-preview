@@ -1,20 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="ChodLabs Icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" role="img" aria-label="ChodLabs Trajectory Symbol">
   <defs>
-    <linearGradient id="clGradIcon" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#4F46E5" />
-      <stop offset="50%" stop-color="#6366F1" />
-      <stop offset="100%" stop-color="#06B6D4" />
+    <linearGradient id="clTrajectoryGrad" x1="85%" y1="0%" x2="15%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="25%" stop-color="#00D2FF"/>
+      <stop offset="55%" stop-color="#0066FF"/>
+      <stop offset="82%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#C026D3"/>
     </linearGradient>
-    <linearGradient id="clGlowIcon" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.2"/>
-    </linearGradient>
-    <filter id="shadowIcon" x="-10%" y="-10%" width="130%" height="130%">
-      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-opacity="0.15"/>
-    </filter>
+    <radialGradient id="clDotGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E0F7FF" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#0284C7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect x="6" y="6" width="52" height="52" rx="14" fill="url(#clGradIcon)" filter="url(#shadowIcon)"/>
-  <path d="M42 22C40 19 36 17 31 17C23 17 18 23 18 32C18 41 23 47 31 47C36 47 40 45 42 42" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
-  <path d="M29 32H37C41 32 44 35 44 39V40C44 44 41 47 37 47H30" stroke="url(#clGlowIcon)" stroke-width="3.5" stroke-linecap="round"/>
-  <circle cx="37" cy="25" r="3.5" fill="#38BDF8"/>
+  <g class="cl-trajectory-symbol">
+    <path d="M 48.57 32.07 A 18.00 18.00 0 1 0 54.32 66.44" stroke="url(#clTrajectoryGrad)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M 54.65 27.78 A 23.50 23.50 0 1 0 60.81 69.01" stroke="url(#clTrajectoryGrad)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M 60.17 24.16 A 29.00 29.00 0 1 0 67.15 70.86" stroke="url(#clTrajectoryGrad)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M 66.79 21.74 A 34.50 34.50 0 1 0 73.81 71.71" stroke="url(#clTrajectoryGrad)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M 73.77 20.27 A 40.00 40.00 0 1 0 80.16 72.37" stroke="url(#clTrajectoryGrad)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <!-- Luminous dot with glow -->
+    <circle cx="76.60" cy="21.92" r="4.6" fill="url(#clDotGlow)"/>
+    <circle cx="76.60" cy="21.92" r="2.0" fill="#FFFFFF"/>
+  </g>
 </svg>

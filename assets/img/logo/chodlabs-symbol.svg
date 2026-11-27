@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" role="img" aria-label="ChodLabs Trajectory Symbol">
+  <defs>
+    <linearGradient id="clTrajectoryGrad" x1="85%" y1="0%" x2="15%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="25%" stop-color="#00D2FF"/>
+      <stop offset="55%" stop-color="#0066FF"/>
+      <stop offset="82%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#C026D3"/>
+    </linearGradient>
+    <radialGradient id="clDotGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E0F7FF" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#0284C7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g class="cl-trajectory-symbol">
+    <path d="M 48.57 32.07 A 18.00 18.00 0 1 0 54.32 66.44" stroke="url(#clTrajectoryGrad)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M 54.65 27.78 A 23.50 23.50 0 1 0 60.81 69.01" stroke="url(#clTrajectoryGrad)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M 60.17 24.16 A 29.00 29.00 0 1 0 67.15 70.86" stroke="url(#clTrajectoryGrad)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M 66.79 21.74 A 34.50 34.50 0 1 0 73.81 71.71" stroke="url(#clTrajectoryGrad)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M 73.77 20.27 A 40.00 40.00 0 1 0 80.16 72.37" stroke="url(#clTrajectoryGrad)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <!-- Luminous dot with glow -->
+    <circle cx="76.60" cy="21.92" r="4.6" fill="url(#clDotGlow)"/>
+    <circle cx="76.60" cy="21.92" r="2.0" fill="#FFFFFF"/>
+  </g>
+</svg>
