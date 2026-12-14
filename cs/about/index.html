@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://chodlabs.com/cs/about/">
   <meta property="og:image" content="../../assets/img/logo/chodlabs-logo-dark.png?v=16dg">
   <meta property="og:site_name" content="ChodLabs">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; img-src &#x27;self&#x27; data:; connect-src &#x27;self&#x27;;">
   <link rel="icon" type="image/png" sizes="64x64" href="../../assets/img/logo/favicon-64.png?v=16dg">
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/img/logo/favicon-32.png?v=16dg">
   <link rel="icon" type="image/png" sizes="16x16" href="../../assets/img/logo/favicon-16.png?v=16dg">
@@ -46,10 +46,10 @@
 <a href="../../de/about/index.html" class="lang-btn " data-set-lang="de" aria-pressed="false">DE</a>
         </div>
         <button type="button" class="theme-toggle-btn" id="theme-toggle" aria-label="Přepnout režim zobrazení">
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
         </button>
         <button type="button" class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Otevřít nabídku" aria-expanded="false">
-          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
         </button>
       </div>
     </div>
@@ -72,20 +72,20 @@
     <section class="section">
       <div class="container">
         <div class="breadcrumbs">
-          <a href="../../index.html"><span class="lang-cs">Domů</span><span class="lang-en">Home</span><span class="lang-de">Startseite</span></a>
+          <a href="index.html">Domů</a>
           <span>/</span>
-          <span class="current"><span class="lang-cs">O nás</span><span class="lang-en">About</span><span class="lang-de">Über uns</span></span>
+          <span class="current">O nás</span>
         </div>
 
         <div class="section-header" style="text-align: left; max-width: 800px; margin-bottom: 40px;">
           <h1 class="section-title">
             <span class="lang-cs">O značce ChodLabs</span>
-            <span class="lang-en">About ChodLabs</span>
-            <span class="lang-de">Über ChodLabs</span>
+            
+            
           </h1>
           <p class="section-desc lang-cs">ChodLabs je nezávislá softwarová iniciativa zaměřená na vývoj užitečných, rychlých a bezpečných nástrojů pro ekosystém Apple.</p>
-          <p class="section-desc lang-en">ChodLabs is an independent software initiative focused on building practical, fast, and secure tools for the Apple ecosystem.</p>
-          <p class="section-desc lang-de">ChodLabs ist eine unabhängige Software-Initiative zur Entwicklung praktischer, schneller und sicherer Tools für das Apple-Ökosystem.</p>
+          
+          
         </div>
 
         <div style="max-width: 820px; font-size: 1.0625rem; line-height: 1.7; color: var(--text-secondary);">
@@ -94,33 +94,15 @@
             <p>Věříme, že skvělý software má být přímočarý, spolehlivý a má dělat přesně to, co od něj uživatel očekává — bez skrytých poplatků, bez sběru osobních dat a bez zbytečných komplikací.</p>
             
             <h3 style="color: var(--text-primary); margin: 28px 0 12px 0;">Důraz na soukromí a bezpečnost</h3>
-            <p>Všechny naše aplikace jsou navrženy podle principu <strong>Fail-Closed</strong> a <strong>Privacy-by-Design</strong>. Výpočty a analýzy probíhají výhradně lokálně na vašem Macu. Nepoužíváme sledovací skripty, reklamní platformy ani zbytečné cloudové přenosy.</p>
+            <p>Všechny naše aplikace jsou navrženy podle principu <strong>Fail-Closed</strong> a <strong>Privacy-by-Design</strong>. Výpočty a analýzy probíhají lokálně na vašem zařízení (Mac nebo iPhone). Nepoužíváme sledovací skripty, reklamní platformy ani zbytečné cloudové přenosy.</p>
 
-            <h3 style="color: var(--text-primary); margin: 28px 0 12px 0;">Nativní technologie pro macOS</h3>
-            <p>Vyvíjíme v moderním jazyce Swift s plným využitím nejnovějších API a architektur Apple Silicon i procesorů Intel (Universal 2). Aplikace startují okamžitě, šetří baterii a respektují systémové zvyklosti macOS.</p>
+            <h3 style="color: var(--text-primary); margin: 28px 0 12px 0;">Nativní technologie pro macOS a iOS</h3>
+            <p>Vyvíjíme v moderním jazyce Swift s plným využitím nejnovějších API pro macOS (Apple Silicon i Intel Universal 2) a iOS. Aplikace startují okamžitě, šetří baterii a respektují systémové zvyklosti Apple.</p>
           </div>
 
-          <div class="lang-en">
-            <h3 style="color: var(--text-primary); margin: 28px 0 12px 0;">Our Philosophy</h3>
-            <p>We believe that great software should be straightforward, dependable, and do precisely what the user expects — without hidden fees, tracking, or unnecessary complexity.</p>
+          
 
-            <h3 style="color: var(--text-primary); margin: 28px 0 12px 0;">Privacy & Safety by Design</h3>
-            <p>All our applications are built around <strong>Fail-Closed</strong> and <strong>Privacy-by-Design</strong> principles. Data processing occurs strictly on your local device. We use zero tracking scripts, advertising SDKs, or cloud relays.</p>
-
-            <h3 style="color: var(--text-primary); margin: 28px 0 12px 0;">Native macOS Engineering</h3>
-            <p>We craft our software natively in modern Swift, leveraging Apple Silicon and Intel architectures (Universal 2). Applications launch instantly, conserve battery, and honor macOS conventions.</p>
-          </div>
-
-          <div class="lang-de">
-            <h3 style="color: var(--text-primary); margin: 28px 0 12px 0;">Unsere Philosophie</h3>
-            <p>Wir sind überzeugt, dass exzellente Software unkompliziert und zuverlässig sein muss — ohne versteckte Gebühren, Tracking oder unnötige Komplexität.</p>
-
-            <h3 style="color: var(--text-primary); margin: 28px 0 12px 0;">Datenschutz & Sicherheit von Grund auf</h3>
-            <p>Alle unsere Anwendungen basieren auf den Prinzipien <strong>Fail-Closed</strong> und <strong>Privacy-by-Design</strong>. Die Verarbeitung erfolgt rein lokal auf Ihrem Mac ohne Cloud-Übertragungen.</p>
-
-            <h3 style="color: var(--text-primary); margin: 28px 0 12px 0;">Native macOS-Entwicklung</h3>
-            <p>Wir entwickeln nativ in modernem Swift für Apple Silicon und Intel (Universal 2). Blitzschneller Start, akkuschonend und im Einklang mit macOS.</p>
-          </div>
+          
         </div>
       </div>
     </section>
@@ -138,7 +120,7 @@
             <img src="../../assets/img/logo/chodlabs-logo-dark.png?v=16dg" class="brand-logo logo-dark" width="100" height="30" alt="ChodLabs">
             <img src="../../assets/img/logo/chodlabs-logo-light.png?v=16dg" class="brand-logo logo-light" width="110" height="30" alt="ChodLabs">
           </a>
-          <p>Moderní, spolehlivý a bezpečný software pro Mac s důrazem na soukromí a čisté rozhraní.</p>
+          <p>Moderní, spolehlivý a bezpečný software pro macOS a iOS s důrazem na soukromí a čisté rozhraní.</p>
         </div>
         <div class="footer-nav-groups">
           <div class="footer-col">

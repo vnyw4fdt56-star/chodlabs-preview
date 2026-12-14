@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
   "version": "1.0.0",
-  "lastUpdated": "2026-11-26",
+  "lastUpdated": "2026-12-14",
   "apps": [
     {
       "id": "diskcollage",
@@ -11,7 +11,7 @@
         "en": "Safe & smart disk space cleaner",
         "de": "Festplatte sicher bereinigen"
       },
-      "icon": "/assets/img/apps/diskcollage.png",
+      "icon": "assets/img/apps/diskcollage.png",
       "platform": "macOS 13.0+",
       "architecture": "Universal 2 (Apple Silicon & Intel)",
       "status": "coming_soon",
@@ -108,7 +108,7 @@
         "en": "Czech fishing grounds, rules & logbook",
         "de": "Tschechische Angelreviere, Regeln & Fangbuch"
       },
-      "icon": "/assets/img/apps/revirradar.png",
+      "icon": "assets/img/apps/revirradar.png",
       "platform": "iOS 17.0+",
       "appLanguage": {
         "cs": "Čeština",
