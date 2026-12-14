@@ -101,32 +101,36 @@
       ]
     },
     {
-      "id": "screenmind",
-      "name": "ScreenMind",
+      "id": "revirradar",
+      "name": "RevirRadar",
       "tagline": {
-        "cs": "Inteligentní kontextový asistent pro macOS",
-        "en": "Intelligent contextual assistant for macOS",
-        "de": "Intelligenter kontextueller Assistent für macOS"
+        "cs": "Rybářské revíry, pravidla lovu a deník pro ČR",
+        "en": "Czech fishing grounds, rules & logbook",
+        "de": "Tschechische Angelreviere, Regeln & Fangbuch"
       },
-      "icon": "/assets/img/apps/screenmind-placeholder.svg",
-      "platform": "macOS",
-      "architecture": "Universal 2 (Apple Silicon & Intel)",
-      "status": "in_development",
+      "icon": "/assets/img/apps/revirradar-placeholder.svg",
+      "platform": "iOS 17.0+",
+      "appLanguage": {
+        "cs": "Čeština",
+        "en": "Czech",
+        "de": "Tschechisch"
+      },
+      "status": "coming_soon",
       "statusLabel": {
-        "cs": "Ve vývoji",
-        "en": "In Development",
-        "de": "In Entwicklung"
+        "cs": "Připravujeme",
+        "en": "Coming Soon",
+        "de": "In Vorbereitung"
       },
       "shortDescription": {
-        "cs": "Připravovaná nová aplikace pro Mac. Více informací a ověřené parametry představíme po dokončení interních fází vývoje.",
-        "en": "Upcoming new macOS application. More information and verified specifications will be revealed following internal development milestones.",
-        "de": "Kommende neue macOS-Anwendung. Weitere Informationen und verifizierte Parameter werden nach Abschluss interner Entwicklungsphasen vorgestellt."
+        "cs": "Mobilní aplikace pro rybáře v České republice, která podle polohy nebo výběru na mapě rozpozná rybářský revír a zobrazí platné denní doby lovu, hájení a nejmenší lovné míry. Součástí je lokální rybářský deník s offline rozpoznáním druhu ryby z fotografie, předpověď počasí pro daný revír a přehled aktivní docházky.",
+        "en": "Mobile app for anglers in the Czech Republic that identifies fishing grounds by GPS location or map selection and displays daily fishing hours, closed seasons, and minimum catch sizes. Includes a local fishing logbook with offline AI fish species recognition from photos, weather forecast for the selected ground, and active session tracking.",
+        "de": "Mobile App für Angler in der Tschechischen Republik, die Angelreviere per GPS-Standort oder Kartenauswahl erkennt und tägliche Angelzeiten, Schonzeiten sowie Mindestmaße anzeigt. Enthält ein lokales Fangbuch mit Offline-KI-Fischartenerkennung aus Fotos, Wettervorhersage für das gewählte Revier und eine Übersicht aktiver Angelsitzungen."
       },
-      "pricingModel": "Bude upřesněno",
+      "pricingModel": "Freemium (zdarma / PRO jednorázový nákup 199 Kč)",
       "urls": {
-        "product": "/screenmind/",
-        "support": "/screenmind/support/",
-        "privacy": "/screenmind/privacy/",
+        "product": "/revirradar/",
+        "support": "/revirradar/support/",
+        "privacy": "/revirradar/privacy/",
         "appStore": null
       }
     }
